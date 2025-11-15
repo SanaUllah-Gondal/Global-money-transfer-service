@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PakGlobalSend | Send Money Worldwide from Pakistan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">🇵🇰 <span>PakGlobalSend</span></div>
+    <ul class="nav-menu">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#send" class="nav-link">Send Money</a></li>
+      <li><a href="#rates" class="nav-link">Live Rates</a></li>
+      <li><a href="#security" class="nav-link">Security</a></li>
+      <li><a href="#support" class="nav-link">Support</a></li>
+      <li><a href="#login" class="nav-link btn-login">Login / Sign Up</a></li>
+    </ul>
+    <div class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Main Sections (Act as "screens") -->
+  <main>
+    <!-- Home Screen -->
+    <section id="home" class="screen active">
+      <div class="hero">
+        <h1>Send Money Globally—Fast, Safe, Low-Cost</h1>
+        <p>From Pakistan to 190+ countries in minutes. Trusted by 500,000+ users.</p>
+        <div class="cta-buttons">
+          <button class="btn-primary" onclick="navigateTo('#send')">Send Now</button>
+          <button class="btn-outline" onclick="navigateTo('#rates')">Check Rates</button>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Instant Transfer</h3>
+          <p>Money arrives in minutes, not days.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-lock"></i>
+          <h3>Bank-Grade Security</h3>
+          <p>256-bit encryption & SBP-licensed.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-percent"></i>
+          <h3>Low Fees</h3>
+          <p>From ₨0 fee on first transfer!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Send Money Screen -->
+    <section id="send" class="screen">
+      <div class="screen-header">
+        <h2><i class="fas fa-paper-plane"></i> Send Money Abroad</h2>
+        <p>Fill details — we’ll handle the rest.</p>
+      </div>
+      <div class="send-form">
+        <div class="form-row">
+          <label>Send From (PKR)</label>
+          <input type="number" placeholder="Amount in PKR" value="10000" />
+        </div>
+        <div class="form-row">
+          <label>Send To Country</label>
+          <select>
+            <option>🇺🇸 United States (USD)</option>
+            <option>🇬🇧 United Kingdom (GBP)</option>
+            <option>🇦🇪 UAE (AED)</option>
+            <option>🇸🇦 Saudi Arabia (SAR)</option>
+            <option>🇨🇦 Canada (CAD)</option>
+            <option>🇩🇪 Germany (EUR)</option>
+            <option>🇯🇵 Japan (JPY)</option>
+            <option>🇮🇳 India (INR)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Recipient Name</label>
+          <input type="text" placeholder="Full Name" />
+        </div>
+        <div class="form-row">
+          <label>Delivery Method</label>
+          <div class="delivery-options">
+            <label><input type="radio" name="delivery" checked /> Bank Deposit</label>
+            <label><input type="radio" name="delivery" /> Mobile Wallet</label>
+            <label><input type="radio" name="delivery" /> Cash Pickup</label>
+          </div>
+        </div>
+        <button class="btn-primary btn-wide">Continue →</button>
+      </div>
+    </section>
+
+    <!-- Live Rates Screen -->
+    <section id="rates" class="screen">
+      <div class="screen-header">
+        <h2><i class="fas fa-exchange-alt"></i> Live Exchange Rates</h2>
+        <p>Real-time PKR conversions (updated every 60s)</p>
+      </div>
+      <div class="rates-grid">
+        <div class="rate-card">
+          <div class="flag">🇺🇸</div>
+          <div>
+            <div class="currency">1 USD</div>
+            <div class="rate">= ₨ 278.45</div>
+          </div>
+        </div>
+        <div class="rate-card">
+          <div class="flag">🇬🇧</div>
+          <div>
+            <div class="currency">1 GBP</div>
+            <div class="rate">= ₨ 349.20</div>
+          </div>
+        </div>
+        <div class="rate-card">
+          <div class="flag">🇦🇪</div>
+          <div>
+            <div class="currency">1 AED</div>
+            <div class="rate">= ₨ 76.10</div>
+          </div>
+        </div>
+        <div class="rate-card">
+          <div class="flag">🇸🇦</div>
+          <div>
+            <div class="currency">1 SAR</div>
+            <div class="rate">= ₨ 74.05</div>
+          </div>
+        </div>
+      </div>
+      <p class="rate-note">✅ Zero hidden fees | <span class="highlight">Best rate guarantee</span></p>
+    </section>
+
+    <!-- Security Screen -->
+    <section id="security" class="screen">
+      <div class="screen-header">
+        <h2><i class="fas fa-shield-alt"></i> Your Security, Our Priority</h2>
+      </div>
+      <div class="security-items">
+        <div class="security-item">
+          <i class="fas fa-user-shield icon-large"></i>
+          <h3>SBP & FIA Compliant</h3>
+          <p>Licensed by State Bank of Pakistan & monitored by FIA Cyber Crime Wing.</p>
+        </div>
+        <div class="security-item">
+          <i class="fas fa-fingerprint icon-large"></i>
+          <h3>Biometric Auth</h3>
+          <p>Login & transactions secured with fingerprint/face ID.</p>
+        </div>
+        <div class="security-item">
+          <i class="fas fa-file-invoice-dollar icon-large"></i>
+          <h3>Fraud Monitoring</h3>
+          <p>AI-powered real-time fraud detection 24/7.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & Login Screens -->
+    <section id="support" class="screen">
+      <div class="screen-header">
+        <h2><i class="fas fa-headset"></i> 24/7 Customer Support</h2>
+      </div>
+      <div class="support-grid">
+        <div class="support-card">
+          <i class="fab fa-whatsapp"></i>
+          <h3>WhatsApp</h3>
+          <p>+92 300 1234567</p>
+        </div>
+        <div class="support-card">
+          <i class="fas fa-phone"></i>
+          <h3>Call Center</h3>
+          <p>0800-PakSend (725-7363)</p>
+        </div>
+        <div class="support-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>help@pakglobalsend.com</p>
+        </div>
+        <div class="support-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Lahore Office</h3>
+          <p>DHA Phase 5, Lahore</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="login" class="screen">
+      <div class="login-box">
+        <h2>Log In to Your Account</h2>
+        <input type="text" placeholder="📧 Email or Phone" />
+        <input type="password" placeholder="🔒 Password" />
+        <button class="btn-primary btn-wide">Log In</button>
+        <div class="alt-options">
+          <a href="#">Forgot Password?</a> •
+          <a href="#" onclick="navigateTo('#send')">Create Account</a>
+        </div>
+        <div class="social-login">
+          <button><i class="fab fa-google"></i> Google</button>
+          <button><i class="fab fa-facebook-f"></i> Facebook</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
